@@ -1,0 +1,17 @@
+{
+ "name": "semi_unimatch_v2",
+ "group": "SEMISL_A",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the supervised-only reference",
+ "metric": "val mIoU (19 classes)",
+ "value": 0.2938,
+ "chance": 0.3137,
+ "first10_loss": 0.95125,
+ "last10_loss": 0.19979,
+ "gpu_h": 0.05,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-21 16:32",
+ "notes": "UniMatch V2 (Yang et al. 2025) reduced: EMA teacher pseudo-labels, one strong image view, two streams with complementary channel dropout on encoder features. Workshop: ResNet-18 (paper: DINOv2 ViT); 502 labelled / 4525 unlabelled frames; 4000 steps; seed 777"
+}
